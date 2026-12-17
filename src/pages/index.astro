@@ -1,0 +1,102 @@
+---
+import Cabecera from "../components/Cabecera.astro";
+import Tarjeta from "../components/Tarjeta.astro";
+import Pie from "../components/Pie.astro";
+import Arbol from "../components/Arbol.jsx";
+---
+
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Una noche de Navidad</title>
+    </head>
+
+    <body>
+        <Cabecera />
+
+        <main>
+            <Arbol client:load />
+
+            <Tarjeta
+                titulo="Felices fiestas"
+                mensaje="Que esta Navidad esté llena de buenos momentos, felicidad y recuerdos inolvidables."
+            />
+        </main>
+
+        <Pie />
+    </body>
+</html>
+
+<style is:global>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #0b162b;
+        color: white;
+    }
+
+    main {
+        max-width: 850px;
+        margin: auto;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .zona-arbol {
+        text-align: center;
+    }
+
+    .estrella {
+        color: gold;
+        font-size: 40px;
+    }
+
+    .arbol {
+        background-color: #28785e;
+        width: 220px;
+        height: 240px;
+        margin: auto;
+        clip-path: polygon(50% 0, 100% 100%, 0 100%);
+        box-sizing: border-box;
+        padding-top: 85px;
+    }
+
+    .arbol p {
+        margin: 5px;
+        font-size: 23px;
+    }
+
+    .tronco {
+        width: 40px;
+        height: 40px;
+        background-color: #876247;
+        margin: auto;
+    }
+
+    .apagadas {
+        color: #205440;
+    }
+
+    .encendidas {
+        color: gold;
+    }
+
+    button {
+        background-color: #efd18a;
+        color: #0b162b;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 5px;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+        main {
+            flex-direction: column;
+        }
+    }
+</style>
