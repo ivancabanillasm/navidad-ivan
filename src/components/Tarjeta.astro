@@ -2,28 +2,14 @@
 const { titulo, mensaje } = Astro.props;
 ---
 
-<section>
-    <h2>{titulo}</h2>
+<section class="tarjeta">
+
+    <h1>{titulo}</h1>
+
     <p>{mensaje}</p>
+
     <hr>
-    <p>¡Feliz Navidad y feliz 2027!</p>
+
+    <h3>Feliz Navidad y próspero 2027</h3>
+
 </section>
-
-<style>
-    section {
-        background-color: #1c2d49;
-        border: 1px solid #405575;
-        border-radius: 15px;
-        padding: 30px;
-        flex: 1;
-    }
-
-    h2 {
-        color: #efd18a;
-        font-size: 30px;
-    }
-
-    p {
-        line-height: 1.6;
-    }
-</style>

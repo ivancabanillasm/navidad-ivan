@@ -1,0 +1,319 @@
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #203853, #081425);
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #405575;
+    color: #efd18a;
+}
+
+header h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header p {
+    color: #bbc9dc;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.postal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 30px;
+}
+
+.tarjeta {
+    flex: 1;
+}
+
+.tarjeta h1 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+    line-height: 1.1;
+    color: #efd18a;
+    margin-bottom: 25px;
+}
+
+.tarjeta p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #bbc9dc;
+}
+
+.tarjeta hr {
+    border-color: #405575;
+    margin: 25px 0;
+}
+
+.tarjeta h3 {
+    color: #efd18a;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.zona-arbol {
+    text-align: center;
+}
+
+.arbol {
+    position: relative;
+    width: 280px;
+    height: 330px;
+    margin: 0 auto;
+}
+
+.estrella {
+    position: absolute;
+    top: 0;
+    left: 110px;
+    font-size: 55px;
+    color: #b7a16e;
+    z-index: 4;
+}
+
+.rama {
+    position: absolute;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.rama1 {
+    width: 140px;
+    height: 110px;
+    top: 40px;
+    left: 70px;
+    background-color: #34885f;
+    z-index: 3;
+}
+
+.rama2 {
+    width: 200px;
+    height: 140px;
+    top: 85px;
+    left: 40px;
+    background-color: #216d4e;
+    z-index: 2;
+}
+
+.rama3 {
+    width: 260px;
+    height: 160px;
+    top: 130px;
+    left: 10px;
+    background-color: #17563d;
+    z-index: 1;
+}
+
+.tronco {
+    position: absolute;
+    width: 35px;
+    height: 40px;
+    top: 285px;
+    left: 122px;
+    background-color: #825237;
+}
+
+.bola {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: #294d3f;
+    z-index: 5;
+    transition: 0.4s;
+}
+
+.bola1 {
+    top: 90px;
+    left: 134px;
+}
+
+.bola2 {
+    top: 130px;
+    left: 108px;
+}
+
+.bola3 {
+    top: 130px;
+    left: 160px;
+}
+
+.bola4 {
+    top: 185px;
+    left: 80px;
+}
+
+.bola5 {
+    top: 180px;
+    left: 135px;
+}
+
+.bola6 {
+    top: 185px;
+    left: 190px;
+}
+
+.bola7 {
+    top: 250px;
+    left: 55px;
+}
+
+.bola8 {
+    top: 240px;
+    left: 135px;
+}
+
+.bola9 {
+    top: 250px;
+    left: 215px;
+}
+
+.activo .bola {
+    background-color: #ffd700;
+    box-shadow: 0 0 18px #ffd700;
+}
+
+.activo .bola2,
+.activo .bola5,
+.activo .bola9 {
+    background-color: #ff5050;
+    box-shadow: 0 0 18px #ff5050;
+}
+
+.activo .bola3,
+.activo .bola6,
+.activo .bola8 {
+    background-color: #8ed8ff;
+    box-shadow: 0 0 18px #8ed8ff;
+}
+
+.activo .estrella {
+    color: gold;
+    text-shadow: 0 0 25px gold;
+}
+
+.regalo {
+    position: absolute;
+    width: 50px;
+    height: 35px;
+    bottom: 0;
+    z-index: 6;
+    border-radius: 3px;
+}
+
+.regalo1 {
+    left: 40px;
+    background: linear-gradient(
+        90deg,
+        #ab2736 40%,
+        #efd18a 40%,
+        #efd18a 60%,
+        #ab2736 60%
+    );
+}
+
+.regalo2 {
+    right: 40px;
+    background: linear-gradient(
+        90deg,
+        #efd18a 40%,
+        #ab2736 40%,
+        #ab2736 60%,
+        #efd18a 60%
+    );
+}
+
+.zona-arbol button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #efd18a;
+    color: #081425;
+    font-weight: bold;
+    padding: 14px 24px;
+    border-radius: 8px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.zona-arbol button:hover {
+    background-color: white;
+}
+
+.deseos {
+    background-color: #152942;
+    border: 1px solid #405575;
+    margin-top: 40px;
+    color: #efd18a;
+}
+
+.swiper {
+    width: 100%;
+    --swiper-theme-color: #efd18a;
+}
+
+.swiper-slide {
+    padding: 20px 45px 45px;
+}
+
+.swiper-slide svg {
+    margin: 10px auto;
+}
+
+.swiper-slide h3 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.swiper-slide p {
+    color: #bbc9dc;
+    font-size: 17px;
+}
+
+footer {
+    text-align: center;
+    color: #bbc9dc;
+    border-top: 1px solid #405575;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+
+    .postal {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .tarjeta h1 {
+        font-size: 38px;
+    }
+
+    header h2 {
+        font-size: 18px;
+    }
+
+    header p {
+        font-size: 12px;
+    }
+
+}
